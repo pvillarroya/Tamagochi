@@ -1,3 +1,6 @@
+/* Faltaria mirar como gestionar  los tiempos, cuando duermes tambien tiene luego mas hambre
+tambien hay que comentar todo */
+
 import time
 import random
 
